@@ -1,0 +1,325 @@
+body {
+  margin: 0;
+  font-family: 'Georgia', serif;
+  background: #4e2108;
+  color: white;
+}
+
+/* Sección Hero */
+.hero {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  padding: 4rem;
+  flex-wrap: wrap;
+  background: #4e2108;
+}
+
+.hero-text {
+  flex: 1;
+  min-width: 300px;
+  max-width: 600px;
+}
+
+.hero-text .nuevo {
+  font-size: 0.8rem;
+  color: #f0cba9;
+  text-transform: uppercase;
+}
+
+.hero-text h1 {
+  font-size: 2.5rem;
+  margin: 1rem 0;
+}
+
+.hero-text .descripcion {
+  margin-bottom: 1.5rem;
+}
+
+.botones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.botones button {
+  background: #f0cba9;
+  color: #4e2108;
+  border: none;
+  padding: 0.8rem 1.5rem;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.botones a {
+  color: #f0cba9;
+  text-decoration: none;
+  font-size: 0.9rem;
+  align-self: center;
+}
+
+.hero-image {
+  flex: 1;
+  min-width: 300px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 2rem;
+}
+
+.hero-image img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+  object-fit: contain;
+}
+
+/* Sección Ventajas */
+.ventajas {
+  background: white;
+  color: #333;
+  text-align: center;
+  padding: 3rem 2rem;
+}
+
+.ventajas h3 {
+  font-size: 1rem;
+  color: #a67c52;
+  text-transform: uppercase;
+  margin-bottom: 0.5rem;
+}
+
+.ventajas h2 {
+  font-size: 1.8rem;
+  margin: 0.5rem 0;
+  color: #1a1a1a;
+}
+
+.ventajas p {
+  color: #555;
+}
+
+.ventajas-grid {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 2rem;
+  flex-wrap: wrap;
+}
+
+.ventaja {
+  max-width: 300px;
+  margin: 1rem;
+  text-align: center;
+}
+
+.ventaja span {
+  font-size: 2rem;
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+/* Sección Arte */
+.arte {
+  background: #f7f1ea;
+  color: #222;
+  padding: 2rem;
+  text-align: center;
+}
+
+.arte h2 {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+}
+
+.arte p {
+  max-width: 600px;
+  margin: 0 auto;
+  color: #333;
+}
+
+/* Nueva Sección: Intro Fragancia */
+.intro-fragancia {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  padding: 3rem 2rem;
+  background: #5a2c0f;
+  color: white;
+}
+
+.intro-image {
+  flex: 1;
+  min-width: 300px;
+  text-align: center;
+}
+
+.intro-image img {
+  max-width: 350px;
+  width: 100%;
+  border-radius: 10px;
+}
+
+.intro-texto {
+  flex: 1;
+  min-width: 300px;
+  padding: 2rem;
+}
+
+.intro-texto .etiqueta {
+  font-size: 0.8rem;
+  color: #d3b08a;
+  text-transform: uppercase;
+}
+
+.intro-texto h2 {
+  font-size: 2rem;
+  margin: 1rem 0;
+}
+
+.intro-texto p {
+  margin-bottom: 1.5rem;
+  line-height: 1.6;
+}
+
+.intro-texto button {
+  background: #d3a66f;
+  color: #4e2108;
+  border: none;
+  padding: 0.8rem 1.5rem;
+  font-weight: bold;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* Nueva Sección: Galería Perfumes */
+.galeria-perfumes {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 2rem;
+  background: #fff;
+  color: #222;
+}
+
+.perfume {
+  flex: 1 1 150px;
+  max-width: 200px;
+  margin: 1rem;
+  text-align: center;
+}
+
+.perfume img {
+  width: 100%;
+  border-radius: 10px;
+  height: auto;
+}
+
+.perfume p {
+  margin-top: 0.5rem;
+  font-weight: bold;
+  color: #1a1a1a;
+  font-size: 0.9rem;
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    padding: 2rem;
+    text-align: center;
+  }
+
+  .hero-text {
+    max-width: 100%;
+  }
+
+  .hero-image {
+    margin-top: 2rem;
+  }
+
+  .botones {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .botones button,
+  .botones a {
+    width: 100%;
+    text-align: center;
+  }
+
+  .ventajas-grid {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .intro-fragancia {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .intro-texto {
+    padding: 1rem;
+  }
+
+  .galeria-perfumes {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .perfume {
+    max-width: 100%;
+  }
+}
+/* Footer */
+footer {
+  background-color: #000;
+  color: #ccc;
+  padding: 2rem 1rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.2rem;
+}
+
+footer .social-links {
+  display: flex;
+  gap: 1rem;
+}
+
+footer .social-links a {
+  color: #ccc;
+  font-size: 1.2rem;
+  transition: color 0.3s ease;
+}
+
+footer .social-links a:hover {
+  color: #f0cba9;
+}
+
+footer .nav-links {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+footer .nav-links a {
+  color: #fff;
+  font-size: 0.9rem;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+footer .nav-links a:hover {
+  color: #f0cba9;
+}
+
+footer .copyright {
+  font-size: 0.75rem;
+  color: #888;
+}
